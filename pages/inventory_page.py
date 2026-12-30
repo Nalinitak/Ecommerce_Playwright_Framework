@@ -29,10 +29,10 @@ class InventoryPage:
     # Add any product to cart parent locator
     @allure.step("Add product to cart")
     def add_product_to_cart(self,product_name:str):
-        product_locator = self.inventory_teams.filter(has_text =product_name)    
+        product_locator = self.inventory_teams.filter(has_text=product_name)    
    
             # Add any product to cart child locator
-        add_button_locator = product_locator .get_by_role("button", name="Add to cart")  
+        add_button_locator = product_locator.get_by_role("button", name="Add to cart")  
     
         add_button_locator.click()
     
