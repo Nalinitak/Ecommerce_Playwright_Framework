@@ -48,7 +48,7 @@ def test_dropdown_sorting(page:Page, login_page:LoginPage,inventory_page:Invento
     print("Shopping cart badge count after adding products:", count_after_adding)
     assert count_after_adding == "3"
     
-    page.wait_for_timeout(2000) 
+    # page.wait_for_timeout(2000) 
     # Wait for 2 seconds after clicking the shopping cart
      # 3. Remove one item
     inventory_page.remove_product_from_cart("Sauce Labs Bike Light")
@@ -60,7 +60,7 @@ def test_dropdown_sorting(page:Page, login_page:LoginPage,inventory_page:Invento
     print("shopping cart count after removing iteam :",count_after_removing)
     assert count_after_removing == "2"
     
-    page.wait_for_timeout(2000) 
+    # page.wait_for_timeout(2000) 
     
     # 5. Click on the shopping cart icon to navigate to the cart page\
     inventory_page.click_shopping_cart()
@@ -68,4 +68,4 @@ def test_dropdown_sorting(page:Page, login_page:LoginPage,inventory_page:Invento
     expect(page).to_have_url("https://www.saucedemo.com/cart.html")
     print(">>> Successfully navigated to the Cart page!")   
     
-    page.wait_for_timeout(2000)
+    # page.wait_for_timeout(2000)

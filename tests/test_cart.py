@@ -17,9 +17,9 @@ def test_cart_count(page:Page,login_page:LoginPage,inventory_page:InventoryPage,
     
     #add product
     inventory_page.add_product_to_cart("Sauce Labs Backpack") 
-    page.wait_for_timeout(2000)
+    # page.wait_for_timeout(2000)
     inventory_page.click_shopping_cart()
-    page.wait_for_timeout(2000)
+    # page.wait_for_timeout(2000)
      # 3. Verify URL is cart page
     expect(page).to_have_url("https://www.saucedemo.com/cart.html")
      
@@ -30,7 +30,7 @@ def test_cart_count(page:Page,login_page:LoginPage,inventory_page:InventoryPage,
     assert item_count == 1
     
     cart_page.click_checkout()
-    page.wait_for_timeout(2000)
+    # page.wait_for_timeout(2000)
     
 
     

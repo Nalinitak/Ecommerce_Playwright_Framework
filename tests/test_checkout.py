@@ -11,18 +11,18 @@ def test_checkout(page:Page,login_page:LoginPage,inventory_page:InventoryPage,ca
     login_page.enter_username(USERNAME)
     login_page.enter_password(PASSWORD)
     login_page.click_login()
-    page.wait_for_timeout(2000)
+    # page.wait_for_timeout(2000)
     #add product
     
     inventory_page.add_product_to_cart("Sauce Labs Backpack")
     inventory_page.click_shopping_cart()
-    page.wait_for_timeout(2000)
+    # page.wait_for_timeout(2000)
     # go to card
     cart_page.click_checkout()
     
     #check out add customer details
     checkout_page.enter_customer_info("nalini", "tak", "41061")
-    page.wait_for_timeout(2000)
+    # page.wait_for_timeout(2000)
     checkout_page.click_continue()
      # finish
     checkout_page.click_finish()

@@ -81,10 +81,10 @@ def test_logout(page:Page,login_page:LoginPage):
     
     # Click on the menu button
     login_page.click_menu()
-    page.wait_for_timeout(1000)  # Wait for 1 second before clicking the logout button
+    # page.wait_for_timeout(1000)  # Wait for 1 second before clicking the logout button
     
     # Click on the logout button
     login_page.click_logout()
-    page.wait_for_timeout(1000)  # Wait for 1 second after clicking the logout button
+    # page.wait_for_timeout(1000)  # Wait for 1 second after clicking the logout button
     # Verify that the user is redirected to the login page after logout
     expect(page).to_have_url(BASE_URL)
