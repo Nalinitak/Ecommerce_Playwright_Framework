@@ -16,5 +16,5 @@ class CartPage:
     
     #count card iteam
     @allure.step("Get total item count in the cart")
-    def get_card_item_count(self)-> int:
+    def get_cart_item_count(self)-> int:
         return self.cart_item.count()           
